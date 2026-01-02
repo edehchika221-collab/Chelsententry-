@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Chelsententry</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .cart-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+        }
+
+        .cart-table th {
+            text-align: left;
+            padding: 1.5rem 1rem;
+            border-bottom: 1px solid var(--color-border);
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+        }
+
+        .cart-table td {
+            padding: 1.5rem 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cart-item-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50px 50px 0 0;
+            /* Mini Arch */
+        }
+
+        .cart-summary {
+            background-color: var(--color-surface);
+            padding: 3rem;
+            border: 1px solid var(--color-border);
+            max-width: 450px;
+            margin-left: auto;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .total-row {
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-top: 2px solid var(--color-primary);
+            padding-top: 1.5rem;
+            margin-top: 1.5rem;
+            font-family: var(--font-heading);
+        }
+
+        .remove-btn {
+            color: #999;
+            text-decoration: underline;
+            font-size: 0.8rem;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .remove-btn:hover {
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Chelsententry</a>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Perfumes</a></li>
+                    <li><a href="about.html">Brand</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search"><i data-lucide="search"></i></button>
+                <a href="cart.html" class="icon-btn" aria-label="Cart"><i data-lucide="shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+                <button class="mobile-menu-btn" aria-label="Menu"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding">
+        <h1 style="margin-bottom: 3rem; font-size: 3rem; text-align: center;">Your Shopping Bag</h1>
+
+        <div id="cart-content">
+            <!-- Cart items injected here -->
+            <p>Your bag is currently empty.</p>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Chelsententry</h3>
+                <p>Sustainable luxury for the modern soul.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 Chelsententry. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCartPage();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,416 @@
+/* --- Variables --- */
+:root {
+    /* Colors - Editorial Monochrome */
+    --color-primary: #000000;
+    --color-accent: #333333;
+    /* Dark Grey instead of Bronze */
+    --color-bg: #FFFFFF;
+    /* Pure White */
+    --color-surface: #F9F9F9;
+    /* Very subtle grey for contrast */
+    --color-text: #111111;
+    --color-text-light: #555555;
+    --color-border: #E5E5E5;
+
+    /* Typography */
+    --font-heading: 'Playfair Display', serif;
+    /* Changed from Cinzel */
+    --font-body: 'Lato', sans-serif;
+
+    /* Spacing */
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 40px;
+    --spacing-xl: 80px;
+
+    /* Transitions */
+    --transition-fast: 0.3s ease;
+
+    /* Radius */
+    --radius-pill: 999px;
+    --radius-std: 0px;
+    /* Sharp edges for standard boxes */
+}
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    font-weight: 500;
+    /* Lighter weight for elegance */
+    line-height: 1.1;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--transition-fast);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* --- Utilities --- */
+.container {
+    max-width: 1400px;
+    /* Wider for editorial feel */
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.section-padding {
+    padding: var(--spacing-xl) 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    transition: all var(--transition-fast);
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-pill);
+    /* Pill buttons */
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFF;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-text);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-text);
+    color: var(--color-white);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-text);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-text);
+    color: var(--color-white);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-text {
+    padding: 0;
+    color: var(--color-primary);
+    border: none;
+    border-bottom: 1px solid var(--color-primary);
+    border-radius: 0;
+}
+
+/* --- Images --- */
+.img-pill {
+    border-radius: 100px;
+    /* Vertical Pill Shape */
+    object-fit: cover;
+}
+
+.img-circle {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* --- Navigation --- */
+.site-header {
+    padding: var(--spacing-md) 0;
+    background: var(--color-bg);
+    position: sticky;
+    /* Sticky, not fixed over content */
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.nav-links a {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.header-actions {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+/* --- Hero Section (Editorial Style) --- */
+.hero-editorial {
+    padding: var(--spacing-lg) 0;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 5rem;
+    /* Massive Headline */
+    margin-bottom: var(--spacing-md);
+}
+
+.hero-text h1 span {
+    display: block;
+    margin-left: 1.5rem;
+    /* Indent the second line for style */
+    font-style: italic;
+}
+
+.hero-sub {
+    font-size: 1.1rem;
+    max-width: 400px;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text-light);
+}
+
+.hero-img-container {
+    position: relative;
+    height: 600px;
+}
+
+.hero-img-main {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 200px 200px 0 0;
+    /* Arch/Pill Hybrid */
+}
+
+/* --- Products --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.product-card {
+    text-align: center;
+    padding: var(--spacing-md);
+    transition: transform var(--transition-fast);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 0.8;
+    /* Taller */
+    object-fit: cover;
+    border-radius: 100px 100px 0 0;
+    /* Consistent Arch shape */
+    margin-bottom: var(--spacing-md);
+    background-color: var(--color-surface);
+}
+
+.product-title {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-md);
+}
+
+/* --- Brand/About Mockup --- */
+.brand-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+/* --- Footer --- */
+.site-footer {
+    background-color: var(--color-bg);
+    color: var(--color-primary);
+    border-top: 1px solid var(--color-border);
+    padding: var(--spacing-xl) 0;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: var(--color-primary);
+}
+
+/* --- Mobile --- */
+.mobile-menu-btn {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .hero-grid,
+    .brand-split {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-text h1 span {
+        margin-left: 0;
+    }
+
+    .hero-img-container {
+        height: 400px;
+    }
+
+    /* Cart Mobile */
+    .cart-table,
+    .cart-table thead,
+    .cart-table tbody,
+    .cart-table th,
+    .cart-table td,
+    .cart-table tr {
+        display: block;
+    }
+
+    .cart-table thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    .cart-table tr {
+        border: 1px solid #eee;
+        margin-bottom: 1rem;
+    }
+
+    .cart-table td {
+        border: none;
+        border-bottom: 1px solid #f9f9f9;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+    }
+
+    .cart-table td:before {
+        position: absolute;
+        top: 1rem;
+        left: 1rem;
+        width: 45%;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        content: attr(data-label);
+        /* Simpler if we added data-label attr, but keeping hardcoded fix from before implies hardcoded css */
+    }
+
+    /* ... reusing previous pseudo-element content rules ... */
+    .cart-table td:nth-of-type(1):before {
+        content: "Product";
+    }
+
+    .cart-table td:nth-of-type(2):before {
+        content: "Price";
+    }
+
+    .cart-table td:nth-of-type(3):before {
+        content: "Quantity";
+    }
+
+    .cart-table td:nth-of-type(4):before {
+        content: "Total";
+    }
+
+    .cart-table td:nth-of-type(5):before {
+        content: "Action";
+    }
+}

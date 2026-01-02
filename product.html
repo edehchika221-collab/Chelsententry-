@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Nuit Intense Man | Chelsententry</title>
+    <meta name="description"
+        content="Shop Club de Nuit Intense Man Limited Edition - A collector's pride. Intense, long-lasting, and smoky.">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .pdp-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            padding-top: 2rem;
+            align-items: center;
+        }
+
+        .pdp-image img {
+            width: 100%;
+            object-fit: cover;
+            aspect-ratio: 0.8;
+            border-radius: 200px 200px 0 0;
+            /* Editorial Arch */
+        }
+
+        .pdp-info h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            line-height: 1.1;
+        }
+
+        .pdp-price {
+            font-size: 1.5rem;
+            font-family: var(--font-heading);
+            font-style: italic;
+            color: var(--color-text);
+            margin-bottom: 2rem;
+        }
+
+        .pdp-desc {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--color-text-light);
+        }
+
+        .pdp-notes {
+            margin-bottom: 2rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .note-badge {
+            border: 1px solid var(--color-border);
+            padding: 8px 20px;
+            border-radius: 999px;
+            /* Pill */
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: transparent;
+        }
+
+        .add-to-cart-box {
+            border: 1px solid var(--color-border);
+            padding: 2.5rem;
+            margin-top: 2rem;
+            background-color: var(--color-surface);
+            border-radius: 0;
+            /* Sharp edges */
+        }
+
+        @media(max-width: 768px) {
+            .pdp-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .pdp-info h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Chelsententry</a>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Perfumes</a></li>
+                    <li><a href="about.html">Brand</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search"><i data-lucide="search"></i></button>
+                <a href="cart.html" class="icon-btn" aria-label="Cart"><i data-lucide="shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+                <button class="mobile-menu-btn" aria-label="Menu"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="pdp-grid">
+            <div class="pdp-image">
+                <img src="assets/images/lattafa-asad.jpg" alt="Lattafa Asad Collection">
+            </div>
+            <div class="pdp-info">
+                <h1>Lattafa Asad Collection</h1>
+                <div class="pdp-price">₦32,000</div>
+
+                <p class="pdp-desc">
+                    Spicy and warm. A bold statement.
+                    This fragrance is a powerful blend of spice and wood, designed for the man who wants to leave a
+                    lasting impression.
+                </p>
+
+                <div class="pdp-notes">
+                    <span class="note-badge">Black Pepper</span>
+                    <span class="note-badge">Tobacco</span>
+                    <span class="note-badge">Vanilla</span>
+                </div>
+
+                <div class="add-to-cart-box">
+                    <p style="margin-bottom: 1rem;"><strong>Size:</strong> 100ml Eau de Parfum</p>
+                    <button class="btn btn-primary" style="width: 100%;"
+                        onclick="Cart.add({id: 1, name: 'Lattafa Asad Collection', price: 32000, image: 'assets/images/lattafa-asad.jpg'})">Add
+                        to Cart - ₦32,000</button>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #666; text-align: center;">
+                        <i data-lucide="truck" style="vertical-align: middle; height: 16px;"></i> Free shipping on
+                        orders over ₦150,000
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <section class="section-padding text-center" style="max-width: 800px; margin: 0 auto;">
+            <h3>The Scent Journey</h3>
+            <p style="font-size: 1.2rem; color: var(--color-text-light); margin-top: 1rem;">
+                From the sharp, citrusy opening to the smoky, woody dry down, this fragrance commands attention.
+                It is built for the man who is bold, ambitious, and unyielding.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Chelsententry</h3>
+                <p>Sustainable luxury for the modern soul.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 Chelsententry. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chelsententry | World Class Fragrance</title>
+    <meta name="description"
+        content="Discover Chelsententry – 100% natural, cruelty-free luxury perfumes. Essence of elegance, captured in nature.">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Fonts: Adding Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Chelsententry</a>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Perfumes</a></li>
+                    <li><a href="about.html">Brand</a></li>
+                    <li><a href="index.html#contact">Shop</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search"><i data-lucide="search"></i></button>
+                <a href="cart.html" class="icon-btn" aria-label="Cart"><i data-lucide="shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+                <button class="mobile-menu-btn" aria-label="Menu"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Editorial Hero Section -->
+        <section class="hero-editorial">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-sub fade-in-up">Buy Popular Colognes on Sale</p>
+                    <h1 class="fade-in-up delay-1">World Class <span>Fragrance</span></h1>
+                    <div style="margin-top: 2rem;">
+                        <a href="#featured" class="btn btn-primary fade-in-up delay-2">Shop Now</a>
+                    </div>
+                </div>
+                <div class="hero-img-container fade-in-up delay-2">
+                    <img src="assets/images/cdnim-limited.jpg" alt="Featured Perfume" class="hero-img-main">
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="featured" class="section-padding">
+            <div class="container">
+                <header class="text-center" style="margin-bottom: 4rem;">
+                    <h2 style="font-size: 3rem;">The Fragrance Difference</h2>
+                    <p style="margin-top: 1rem; color: var(--color-text-light);">A Truly Timeless Eau De Parfum Became
+                        One Of The Most Beloved Perfumes</p>
+                </header>
+
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Editorial Story Snippet -->
+        <section class="section-padding" style="background-color: var(--color-surface);">
+            <div class="container brand-split">
+                <div class="img-col">
+                    <img src="assets/images/matelot.jpg" class="img-pill" style="height: 500px; width:100%;">
+                </div>
+                <div class="text-col" style="padding: 2rem;">
+                    <h2>A Fragrance Is A Smell, Usually A Pleasant Or Sweet Smell.</h2>
+                    <div style="margin-top: 2rem; display: flex; gap: 2rem;">
+                        <div>
+                            <i data-lucide="droplets" size="32" style="margin-bottom: 1rem;"></i>
+                            <p style="font-size: 0.9rem; color: #666;">A fragrance is a smell, usually a pleasant or
+                                sweet smell. Often perfumes are called fragrances.</p>
+                        </div>
+                        <div>
+                            <i data-lucide="flower" size="32" style="margin-bottom: 1rem;"></i>
+                            <p style="font-size: 0.9rem; color: #666;">A fragrance is a pleasant-smelling liquid which
+                                people put on their bodies to make themselves smell nice.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Chelsententry</h3>
+                <p>Sustainable luxury for the modern soul.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 Chelsententry. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
